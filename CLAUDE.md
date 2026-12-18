@@ -12,7 +12,7 @@ Objetivo: que cuando alguien lo busque, aparezca y se vea **confiable y real**. 
 
 ## Datos
 Datos reales cargados en `DATA` (fuente: formulario "CLEMEN PAGINA WEB.pdf"): Roberto Ricardo Pezzolesi, Pezzolesi Group, matrícula SSN 3242, +45 años, +200 asegurados conformes, 9 aseguradoras, 12 ramos + "otros", WhatsApp Roberto y Lautaro, mail, zona CABA y GBA. Logo en `/assets`.
-Pendiente: URL final, horarios, foto, redes (todavía no tienen). Lo que falte va con **placeholders claros** entre corchetes, ej: `[URL DEL SITIO]`.
+Pendiente: horarios, foto, redes (todavía no tienen). Lo que falte va con **placeholders claros** entre corchetes, ej: `[URL DEL SITIO]`.
 Centralizar todos los datos en un objeto JS al inicio (`const DATA = {...}`) o en comentarios bien marcados, para reemplazarlos fácil cuando llegue el formulario:
 nombre, nombre de la productora, matrícula, años de experiencia, aseguradoras, ramos, frase de cómo trabaja, WhatsApp, mail, dirección/zona, horarios, redes, logo, foto.
 
@@ -38,7 +38,8 @@ nombre, nombre de la productora, matrícula, años de experiencia, aseguradoras,
 - `lang="es-AR"`, imágenes con `alt`, favicon.
 
 ## Antes de publicar
-- Completar `[URL DEL SITIO]` (canonical, Open Graph y JSON-LD).
+- URL actual: `https://pezzolesigroup.vercel.app`. Si cambia el dominio, reemplazarla en `index.html`, `robots.txt`, `sitemap.xml` y `llms.txt`.
+- El JSON-LD está fijo en el `<head>`: si cambian los datos en `DATA`, actualizarlo junto con `llms.txt`.
 - Las listas (aseguradoras, seguros, por qué, preguntas, contacto) tienen respaldo escrito en el HTML; si se cambian los datos en `DATA`, regenerar ese respaldo para que coincida sin JavaScript.
 - Imágenes nuevas: guardarlas en WebP (fotos ~960–1200 px, calidad 70–75); el logo para compartir (`logo-og.jpg`) queda en JPG.
 - `vercel.json` ya define caché: fuentes 1 año, resto de `/assets` 1 día.

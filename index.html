@@ -4,10 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- SEO: falta solo la URL final del sitio ([URL DEL SITIO]) -->
-  <title>Roberto Pezzolesi | Productor de seguros en CABA y GBA | Pezzolesi Group</title>
-  <meta name="description" content="Roberto Ricardo Pezzolesi, productor asesor de seguros con más de 45 años de experiencia y más de 200 asegurados en CABA y Gran Buenos Aires. Auto, moto, hogar, vida, comercio, ART y más. Matrícula SSN 3242.">
-  <link rel="canonical" href="[URL DEL SITIO]">
+  <!-- SEO: si cambia el dominio, reemplazar https://pezzolesigroup.vercel.app acá, en DATA.url, robots.txt, sitemap.xml y llms.txt -->
+  <title>Roberto Pezzolesi | Productor de seguros en CABA y GBA</title>
+  <meta name="description" content="Productor asesor de seguros en CABA y Gran Buenos Aires, con más de 45 años de experiencia. Auto, moto, hogar, vida, comercio y ART. Matrícula SSN 3242.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://pezzolesigroup.vercel.app/">
   <meta name="theme-color" content="#e9e4d9">
 
   <!-- Open Graph (WhatsApp / redes) -->
@@ -16,8 +17,12 @@
   <meta property="og:site_name" content="Pezzolesi Group">
   <meta property="og:title" content="Roberto Pezzolesi | Productor de seguros en CABA y GBA">
   <meta property="og:description" content="Más de 45 años asesorando en seguros y más de 200 asegurados conformes. Te ayudamos a elegir el seguro justo y te acompañamos cuando lo necesitás. Escribinos por WhatsApp.">
-  <meta property="og:url" content="[URL DEL SITIO]">
-  <meta property="og:image" content="[URL DEL SITIO]/assets/logo-og.jpg">
+  <meta property="og:url" content="https://pezzolesigroup.vercel.app/">
+  <meta property="og:image" content="https://pezzolesigroup.vercel.app/assets/logo-og.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="765">
+  <meta property="og:image:alt" content="Logo de Pezzolesi Group">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
@@ -156,6 +161,244 @@
   </style>
   <link rel="stylesheet" href="assets/tailwind.css">
   <script defer src="/_vercel/insights/script.js"></script>
+  <!-- Datos para buscadores: si cambia DATA, actualizar también este bloque -->
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "InsuranceAgency",
+   "@id": "https://pezzolesigroup.vercel.app/#agencia",
+   "name": "Pezzolesi Group",
+   "url": "https://pezzolesigroup.vercel.app/",
+   "description": "Productor asesor de seguros en CABA y Gran Buenos Aires, con más de 45 años de experiencia. Auto, moto, hogar, vida, comercio y ART. Matrícula SSN 3242.",
+   "logo": "https://pezzolesigroup.vercel.app/assets/logo.png",
+   "image": "https://pezzolesigroup.vercel.app/assets/logo-og.jpg",
+   "telephone": "+5491161914125",
+   "email": "roberto@pezzolesigroup.com.ar",
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "name": "Roberto",
+     "telephone": "+5491140534429",
+     "contactType": "customer service",
+     "availableLanguage": "es"
+    },
+    {
+     "@type": "ContactPoint",
+     "name": "Lautaro",
+     "telephone": "+5491161914125",
+     "contactType": "customer service",
+     "availableLanguage": "es"
+    }
+   ],
+   "founder": {
+    "@id": "https://pezzolesigroup.vercel.app/#roberto"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "Ciudad Autónoma de Buenos Aires"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Gran Buenos Aires"
+    }
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Seguros",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Automotor",
+       "description": "Para tu auto, de terceros a todo riesgo."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Motovehículo",
+       "description": "Para ir tranquilo en dos ruedas."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Hogar",
+       "description": "Cuidá tu casa y todo lo que hay adentro."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Vida",
+       "description": "Protección para tu familia."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Accidentes Personales",
+       "description": "Cobertura ante accidentes, en el trabajo o en el día a día."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Embarcaciones",
+       "description": "Para tu lancha, velero o embarcación."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Comercio",
+       "description": "Tu negocio cubierto ante imprevistos."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: ART",
+       "description": "Cobertura para tus empleados."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Responsabilidad Civil",
+       "description": "Por si sin querer causás un daño a otra persona."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Transporte",
+       "description": "Para la mercadería que viaja de un lugar a otro."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Seguro Técnico",
+       "description": "Para equipos y maquinaria de trabajo."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Seguro: Caución",
+       "description": "Garantías para contratos, alquileres y licitaciones."
+      }
+     }
+    ]
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://pezzolesigroup.vercel.app/#roberto",
+   "name": "Roberto Ricardo Pezzolesi",
+   "alternateName": "Roberto Pezzolesi",
+   "jobTitle": "Productor Asesor de Seguros",
+   "worksFor": {
+    "@id": "https://pezzolesigroup.vercel.app/#agencia"
+   },
+   "identifier": {
+    "@type": "PropertyValue",
+    "name": "Matrícula SSN",
+    "value": "3242"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pezzolesigroup.vercel.app/#sitio",
+   "url": "https://pezzolesigroup.vercel.app/",
+   "name": "Pezzolesi Group",
+   "inLanguage": "es-AR",
+   "publisher": {
+    "@id": "https://pezzolesigroup.vercel.app/#agencia"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://pezzolesigroup.vercel.app/#faq",
+   "inLanguage": "es-AR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Quién es Roberto Pezzolesi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Roberto Ricardo Pezzolesi es productor asesor de seguros, con matrícula SSN N.º 3242 y más de 45 años de experiencia. Con Pezzolesi Group asesora a más de 200 asegurados en CABA y Gran Buenos Aires."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué seguros puedo contratar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para vos y tu familia: automotor, motovehículo, hogar, vida, accidentes personales y embarcaciones. Para tu negocio: comercio, ART, responsabilidad civil, transporte, seguro técnico y caución. También cotizamos otras coberturas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo consultar sin compromiso?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Escribinos por WhatsApp, te contamos qué opciones tenés y vos decidís."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Con qué aseguradoras trabajan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Con Mercantil Andina, Federación Patronal, SMG Seguros, Sancor Seguros, Andina ART, Meridional Seguros, Woranz, Cosena Seguros y Testimonio Seguros."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿En qué zonas trabajan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En la Ciudad Autónoma de Buenos Aires y en el Gran Buenos Aires."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué hago si tengo un siniestro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Avisanos y nos ocupamos de los trámites con la aseguradora para que no estés solo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Son productores matriculados?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Estamos matriculados en la Superintendencia de Seguros de la Nación, matrícula N.º 3242."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 
 <body class="font-sans antialiased">
@@ -181,7 +424,7 @@ const DATA = {
   zona: "CABA y Gran Buenos Aires",
   zonas: ["Ciudad Autónoma de Buenos Aires", "Gran Buenos Aires"],
   horarios: "",                            // PENDIENTE: ej. "Lunes a viernes de 9 a 18 h" (vacío = no se muestra)
-  url: "[URL DEL SITIO]",                  // PENDIENTE: dominio final
+  url: "https://pezzolesigroup.vercel.app",  // dominio actual
   foto: "",                                // PENDIENTE: retrato de Roberto, ej. "assets/fotos/roberto.jpg" (vacío = foto de Buenos Aires)
   logo: "assets/logo-simbolo.webp",
   redes: [                                 // todavía no tienen; cuando las tengan: { nombre: "Instagram", url: "https://..." }
@@ -212,6 +455,8 @@ const DATA = {
     { nombre: "Caución",               grupo: "empresas", desc: "Garantías para contratos, alquileres y licitaciones." }
   ],
   faq: [
+    { p: "¿Quién es Roberto Pezzolesi?", r: "Roberto Ricardo Pezzolesi es productor asesor de seguros, con matrícula SSN N.º 3242 y más de 45 años de experiencia. Con Pezzolesi Group asesora a más de 200 asegurados en CABA y Gran Buenos Aires." },
+    { p: "¿Qué seguros puedo contratar?", r: "Para vos y tu familia: automotor, motovehículo, hogar, vida, accidentes personales y embarcaciones. Para tu negocio: comercio, ART, responsabilidad civil, transporte, seguro técnico y caución. También cotizamos otras coberturas." },
     { p: "¿Puedo consultar sin compromiso?", r: "Sí. Escribinos por WhatsApp, te contamos qué opciones tenés y vos decidís." },
     { p: "¿Con qué aseguradoras trabajan?", r: "Con Mercantil Andina, Federación Patronal, SMG Seguros, Sancor Seguros, Andina ART, Meridional Seguros, Woranz, Cosena Seguros y Testimonio Seguros." },
     { p: "¿En qué zonas trabajan?", r: "En la Ciudad Autónoma de Buenos Aires y en el Gran Buenos Aires." },
@@ -258,7 +503,7 @@ const DATA = {
 
 <!-- Marco blanco grande, como en la referencia -->
 <div class="mx-auto max-w-[1400px] p-2.5 pb-24 sm:p-4 sm:pb-24 md:p-5">
-<div class="frame rounded-[1.75rem] md:rounded-[2.25rem] bg-white p-2.5 sm:p-4 md:p-5 space-y-3 md:space-y-4 shadow-[0_20px_60px_-30px_rgba(17,45,67,.45)]">
+<main class="frame rounded-[1.75rem] md:rounded-[2.25rem] bg-white p-2.5 sm:p-4 md:p-5 space-y-3 md:space-y-4 shadow-[0_20px_60px_-30px_rgba(17,45,67,.45)]">
 
 <!-- ============ 1. HERO ============ -->
 <section id="inicio" class="hero-fit px-2 sm:px-4 pt-3 md:pt-4 pb-2">
@@ -333,7 +578,7 @@ const DATA = {
 <section id="seguros" class="px-2 sm:px-4 py-10 md:py-16">
   <div class="text-center max-w-2xl mx-auto">
     <span class="tag rv">Seguros</span>
-    <h2 class="h-section rv mt-4 text-3xl sm:text-4xl lg:text-[2.75rem]">Qué seguros hacemos</h2>
+    <h2 class="h-section rv mt-4 text-3xl sm:text-4xl lg:text-[2.75rem]">Qué seguros hacemos en CABA y Gran Buenos Aires</h2>
     <p class="rv mt-4 text-ink/75 leading-relaxed">Elegí qué querés cuidar y escribinos por ese seguro.</p>
   </div>
   <!-- Pestañas -->
@@ -427,6 +672,8 @@ const DATA = {
     <p class="text-sm text-ink/75 max-w-xs">¿Tenés otra consulta? Escribinos y te respondemos personalmente.</p>
   </div>
   <div id="faq-list" class="mt-8 space-y-2.5">
+<details class="rounded-2xl px-5 py-4 bg-white"><summary class="cursor-pointer font-medium">¿Quién es Roberto Pezzolesi?</summary><p class="pt-3 text-ink/75 leading-relaxed">Roberto Ricardo Pezzolesi es productor asesor de seguros, con matrícula SSN N.º 3242 y más de 45 años de experiencia. Con Pezzolesi Group asesora a más de 200 asegurados en CABA y Gran Buenos Aires.</p></details>
+<details class="rounded-2xl px-5 py-4 bg-white"><summary class="cursor-pointer font-medium">¿Qué seguros puedo contratar?</summary><p class="pt-3 text-ink/75 leading-relaxed">Para vos y tu familia: automotor, motovehículo, hogar, vida, accidentes personales y embarcaciones. Para tu negocio: comercio, ART, responsabilidad civil, transporte, seguro técnico y caución. También cotizamos otras coberturas.</p></details>
 <details class="rounded-2xl px-5 py-4 bg-white"><summary class="cursor-pointer font-medium">¿Puedo consultar sin compromiso?</summary><p class="pt-3 text-ink/75 leading-relaxed">Sí. Escribinos por WhatsApp, te contamos qué opciones tenés y vos decidís.</p></details>
 <details class="rounded-2xl px-5 py-4 bg-white"><summary class="cursor-pointer font-medium">¿Con qué aseguradoras trabajan?</summary><p class="pt-3 text-ink/75 leading-relaxed">Con Mercantil Andina, Federación Patronal, SMG Seguros, Sancor Seguros, Andina ART, Meridional Seguros, Woranz, Cosena Seguros y Testimonio Seguros.</p></details>
 <details class="rounded-2xl px-5 py-4 bg-white"><summary class="cursor-pointer font-medium">¿En qué zonas trabajan?</summary><p class="pt-3 text-ink/75 leading-relaxed">En la Ciudad Autónoma de Buenos Aires y en el Gran Buenos Aires.</p></details>
@@ -468,7 +715,7 @@ const DATA = {
   </footer>
 </section>
 
-</div>
+</main>
 </div>
 
 <!-- Botón flotante WhatsApp: globo de chat que se puede arrastrar -->
@@ -486,7 +733,6 @@ const DATA = {
   document.querySelectorAll("[data-bind]").forEach(el => { el.textContent = D[el.dataset.bind]; });
   document.querySelectorAll("[data-wa]").forEach(a => { a.href = WA; });
   document.getElementById("anio").textContent = new Date().getFullYear();
-  document.title = D.nombre + " | Productor de seguros en " + D.zona;
 
   // Foto y logo
   if (D.foto) {
@@ -532,7 +778,7 @@ const DATA = {
 
   const seguroCard = (r, i) => {
     const wa = "https://wa.me/" + D.whatsapp + "?text=" + encodeURIComponent("Hola! Quería consultar por un seguro de " + r.nombre);
-    return '<li class="seg-card card p-4 sm:p-6 flex flex-col" style="--i:' + i + '">' +
+    return '<li class="seg-card card p-4 sm:p-6 flex flex-col" style="--i:' + i + (r.grupo === grupoActual ? '' : ';display:none') + '">' +
       '<span class="h-12 w-12 rounded-2xl bg-gradient-to-b from-[#2a5a80] to-brand text-gold-light flex items-center justify-center shadow-lg shadow-brand/25">' +
         '<svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[r.nombre] || ICONS.Hogar) + '</svg>' +
       '</span>' +
@@ -542,7 +788,7 @@ const DATA = {
     '</li>';
   };
   const renderSeguros = animar => {
-    grid.innerHTML = D.ramos.filter(r => r.grupo === grupoActual).map(seguroCard).join("");
+    grid.innerHTML = ["personas", "empresas"].map(g => D.ramos.filter(r => r.grupo === g).map(seguroCard).join("")).join("");
     if (animar) { grid.classList.remove("seg-anim"); void grid.offsetWidth; grid.classList.add("seg-anim"); }
   };
   const moverIndicador = () => {
@@ -734,27 +980,6 @@ const DATA = {
     b.addEventListener("click", e => { if (moved) { e.preventDefault(); moved = false; } });
     addEventListener("resize", () => { if (b.style.left) snap(); });
   })();
-
-  // JSON-LD InsuranceAgency generado desde DATA
-  const ld = {
-    "@context": "https://schema.org",
-    "@type": "InsuranceAgency",
-    name: D.productora,
-    founder: { "@type": "Person", name: D.nombre },
-    url: D.url,
-    logo: D.url + "/assets/logo.png",
-    image: D.url + "/assets/logo-og.jpg",
-    telephone: "+" + D.whatsapp,
-    email: D.mail,
-    areaServed: D.zonas.map(z => ({ "@type": "AdministrativeArea", name: z })),
-    knowsAbout: D.ramos.map(r => r.nombre)
-  };
-  if (D.horarios) ld.openingHours = D.horarios;
-  const sameAs = D.redes.filter(r => r.url).map(r => r.url);
-  if (sameAs.length) ld.sameAs = sameAs;
-  const s = document.createElement("script");
-  s.type = "application/ld+json"; s.textContent = JSON.stringify(ld);
-  document.head.appendChild(s);
 })();
 </script>
 </body>
